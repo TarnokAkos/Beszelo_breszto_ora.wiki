@@ -1,0 +1,1 @@
+A használathoz szükséges szeközök
