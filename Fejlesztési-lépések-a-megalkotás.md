@@ -2,4 +2,6 @@ Grafikus kezelő felület megalkotása
 
 Az óra elkészítésének első lépéseként a jól használható kezelő felület megalkotása volt a cél. A fő cél az volt, hogy olyan felhasználók is
 könnyen tudják kezelni az órát akik nem feltétlen rendelkeznek mélyre hatoló informatikai tudással/tapasztalattal. Hiszen hiában tudjuk mi
-informatikusok jól használni a terminál felületet ez nem feltétlen igaza egy átlag felhasználóra.  
+informatikusok jól használni a terminál felületet ez nem feltétlen igaza egy átlag felhasználóra.
+Ehhez a projekthez egy olyan GUI-t kellet megalkotni amin a felhasználó látja a valós időt és e mellett egyszerűen tudja beállítani magának az 
+ébresztőt.
