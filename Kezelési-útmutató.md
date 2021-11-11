@@ -5,3 +5,4 @@
 * Opcionális segéd eszköz lehet egy billentyűzet és egér párosa a program indításához és az ébresztő be állításához
 * Aktív internet kapcsolat
 ## Beüzemelés és működtetés
+1. Python 2 shell használatával
