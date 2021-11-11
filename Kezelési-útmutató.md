@@ -6,3 +6,5 @@
 * Aktív internet kapcsolat
 ## Beüzemelés és működtetés
 1. Python 2 shell használatával
+Miután bekapcsoltunk a Raspberry-t a menü programozás füle alatt a python2 shell ezt elindítjuk.
+A következő lépésben a File fül re kattintva meg nyitjuk az ora.py nevü filet majd futtatjuk
