@@ -10,3 +10,7 @@ igner segítségével egy eszköz tárból gond nélkül tudjuk az általunk kí
 ![](https://circuitdigest.com/sites/default/files/inlineimages/u/GUI-design-for-Jarvis-themed-Speaking-Alarm-Clock.png)
 
 ## A hátralévő rész megalkotása Pythonnal
+
+A kód nagyjából már alapból megvan a QT desinger program által.A kód ezen része tartalmazza a képernyőn megjelenő dolgok fajtáját, stílusát, méretét és pozícióját. Ez után már csak működésre kell bírnunk ezeket az elemeket.
+
+A "set alarm"
