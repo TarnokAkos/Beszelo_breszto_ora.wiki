@@ -27,10 +27,16 @@ Első lépésben meg kell hívnunk azokat a modulokat amik kellenek az óra műk
 Ezekből  az első a felhasználói felülethez kell  a második a beszédhez (szövegfelolvasás), az utolsó pedig az idő szinkronizálásához. 
 A programban ezt követő rész a GUI kód ahogy azt már korábban is írtam. A kód ezen része tartalmazza a képernyőn megjelenő elemek  tulajdonságait és funkcióit. 
 
->
->
->
->
->
+> * self.Time_LCD = QtGui.QLCDNumber(self.centralwidget)
+> * self.Time_LCD.setObjectName(_fromUtf8("Time_LCD"))
+> * self.Time_LCD.setDigitCount(8)
+> * self.Time_LCD.display(strftime("%H"+":"+"%M"+":"+"%S")) #get time from Pi and display it
+> * self.gridLayout.addWidget(self.Time_LCD, 1, 0, 1, 3)
 
-Majd a beállítást kezelő gomb jön ami élesíti az ébresztő órát.
+Majd a beállítást kezelő gomb jön ami élesíti az ébresztő órát.Amikor a felhasználó megnyomja a gombot akkor kell élesíteni az órát erre a button_pressed metódust használtam.
+
+> * self.pushButton = QtGui.QPushButton(self.centralwidget)
+> * self.pushButton.setObjectName(_fromUtf8("pushButton"))
+> * self.pushButton.clicked.connect(self.button_pressed)
+> * self.gridLayout.addWidget(self.pushButton, 2, 1, 1, 1)
+> * MainWindow.setCentralWidget(self.centralwidget) 
