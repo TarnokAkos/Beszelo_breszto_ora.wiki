@@ -1,7 +1,7 @@
 ## A működéshez szükséges modulok telepítése a Raspberry-re
 Amint a projektem címéből is kiderül az ébresztő óra beszélni fog ezt valahogy meg kell valósítani. Ehhez használtam a Text To speech (TTS) motor
 telepítettem. A modulnak számos beállítási lehetősége van én az egyszerűség kedvéért az Espeak motort használtam. A telepítéshez a terminálban 
-sudo apt-get install espeak és a sudo apt-get install python-espeak parancsokat kell futtatnunk. 
+_"sudo apt-get install espeak"_ és a _"sudo apt-get install python-espeak"_ parancsokat kell futtatnunk. 
 
 ## Grafikus kezelő felület megalkotása
 
