@@ -1,3 +1,5 @@
+## A működéshez szükséges modulok telepítése a Raspberry-re
+
 ## Grafikus kezelő felület megalkotása
 
 Az óra elkészítésének első lépéseként a jól használható kezelő felület megalkotása volt a cél. A fő cél az volt, hogy olyan felhasználók is
