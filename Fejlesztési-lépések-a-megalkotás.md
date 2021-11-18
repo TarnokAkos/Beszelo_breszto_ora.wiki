@@ -1,4 +1,4 @@
-## A működéshez szükséges modulok telepítése a Raspberry-re
+## A beszédhez szükséges modulok telepítése a Raspberry-re
 Amint a projektem címéből is kiderül az ébresztő óra beszélni fog ezt valahogy meg kell valósítani. Ehhez használtam a Text To speech (TTS) motor
 telepítettem. A modulnak számos beállítási lehetősége van én az egyszerűség kedvéért az Espeak motort használtam. A telepítéshez a terminálban 
 _"sudo apt-get install espeak"_ és a _"sudo apt-get install python-espeak"_ parancsokat kell futtatnunk. 
@@ -10,8 +10,8 @@ könnyen tudják kezelni az órát akik nem feltétlen rendelkeznek mélyre hato
 informatikusok jól használni a terminál felületet ez nem feltétlen igaza egy átlag felhasználóra.
 
 Ehhez a projekthez egy olyan GUI-t kellet megalkotni amin a felhasználó látja a valós időt és e mellett egyszerűen tudja beállítani magának az 
-ébresztőt. Erre rengeteg mód áll rendelkezésére. Ahogy én utána keresetem a legegyszerűbb de sok fejlesztő  által kedvelt, mert meggyorsítja a fejlesztési folyamatokat, ez a program PyQt4. Ennek a programnak több változata is létezik de én a 4-est használtam a GUI megalkotásához. A Des
-igner segítségével egy eszköz tárból gond nélkül tudjuk az általunk kívánt felületet megalkotni. Mentés után egy .ui filet kapunk amit bármikor módosítani tudunk a kedvünk szerint. A későbbiekben ezt exportáltam a Python programba.
+ébresztőt. Erre rengeteg mód áll rendelkezésére. Ahogy én utána keresetem a legegyszerűbb de sok fejlesztő  által kedvelt, mert meggyorsítja a fejlesztési folyamatokat, ez a program PyQt4. Ennek a programnak több változata is létezik de én a 4-est használtam a GUI megalkotásához.Ezt a Pinkre egy sor alkalmazáával megtudjuk tenni _"sudo apt-get install python-qt4"_ A Designer segítségével egy eszköz tárból gond nélkül tudjuk az általunk kívánt felületet megalkotni. Mentés után egy .ui filet kapunk amit bármikor módosítani tudunk a kedvünk szerint. A későbbiekben ezt exportáltam a Python programba.
+
 ![](https://circuitdigest.com/sites/default/files/inlineimages/u/GUI-design-for-Jarvis-themed-Speaking-Alarm-Clock.png)
 
 ## A hátralévő rész megalkotása Pythonnal
