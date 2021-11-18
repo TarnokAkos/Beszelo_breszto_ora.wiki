@@ -10,3 +10,6 @@ Miután bekapcsoltunk a Raspberry-t a menü programozás füle alatt a python2 s
 A következő lépésben a File fül re kattintva meg nyitjuk az ora.py nevü filet majd futtatjuk( Run -> Run module )
 Ezek után ha mindent jól csináltunk be kell töltődnie a kezelő felületnek.
 2. Terminálon keresztüli indítás
+Első lépésként nyissuk meg a terminált majd gépeljük be a következőt: _"python2 ora.py"_. Ennek a rövid sornak a begépelés után 
+hasonló módon el indul a felhasználói ablak.
+## Hardverek előkészítése:
