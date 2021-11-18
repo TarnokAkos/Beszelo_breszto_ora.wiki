@@ -3,8 +3,10 @@
 * 1 db hangszóró és egy hozzá tartozó aux kábel
 * 1 db monitor vagy 1 db 3.5 inhc-es érintő kijelző amit csatlakoztatni tudunk a Raspberry-re
 * Opcionális segéd eszköz lehet egy billentyűzet és egér párosa a program indításához és az ébresztő be állításához
-* Aktív internet kapcsolat
+* Aktív internet kapcsolat nem feltétlen szükséges
+
 ## Beüzemelés 
+
 1. Python 2 shell használatával
 Miután bekapcsoltunk a Raspberry-t a menü programozás füle alatt a python2 shell ezt elindítjuk.
 A következő lépésben a File fül re kattintva meg nyitjuk az ora.py nevü filet majd futtatjuk( Run -> Run module )
@@ -12,4 +14,5 @@ Ezek után ha mindent jól csináltunk be kell töltődnie a kezelő felületnek
 2. Terminálon keresztüli indítás
 Első lépésként nyissuk meg a terminált majd gépeljük be a következőt: _"python2 ora.py"_. Ennek a rövid sornak a begépelés után 
 hasonló módon el indul a felhasználói ablak.
+
 ## Hardverek előkészítése:
