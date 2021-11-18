@@ -18,4 +18,8 @@ Ehhez a projekthez egy olyan GUI-t kellet megalkotni amin a felhasználó látja
 
 A kód nagyjából már alapból megvan a QT desinger program által.A kód ezen része tartalmazza a képernyőn megjelenő dolgok fajtáját, stílusát, méretét és pozícióját. Ez után már csak működésre kell bírnunk ezeket az elemeket.
 
-A "set alarm"
+Első lépésben meg kell hívnunk azokat a modulokat amik kellenek az óra működéséhez. Ezek a következők lesznek PyGt4, espeak, strftime
+
+* form Pyqt4 import QtCore
+* from espeak import espeak
+* from time import strftime 
