@@ -20,6 +20,17 @@ A kód nagyjából már alapból megvan a QT desinger program által.A kód ezen
 
 Első lépésben meg kell hívnunk azokat a modulokat amik kellenek az óra működéséhez. Ezek a következők lesznek PyGt4, espeak, strftime
 
-* form Pyqt4 import QtCore
-* from espeak import espeak
-* from time import strftime 
+> * form Pyqt4 import QtCore
+> * from espeak import espeak
+> * from time import strftime 
+
+Ezekből  az első a felhasználói felülethez kell  a második a beszédhez (szövegfelolvasás), az utolsó pedig az idő szinkronizálásához. 
+A programban ezt követő rész a GUI kód ahogy azt már korábban is írtam. A kód ezen része tartalmazza a képernyőn megjelenő elemek  tulajdonságait és funkcióit. 
+
+>
+>
+>
+>
+>
+
+Majd a beállítást kezelő gomb jön ami élesíti az ébresztő órát.
