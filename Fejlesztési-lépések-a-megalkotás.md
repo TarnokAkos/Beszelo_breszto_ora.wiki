@@ -41,4 +41,15 @@ Majd a beállítást kezelő gomb jön ami élesíti az ébresztő órát.Amikor
 > * self.gridLayout.addWidget(self.pushButton, 2, 1, 1, 1)
 > * MainWindow.setCentralWidget(self.centralwidget) 
 
-Ezt követően el kell tárolnunk azokat az értékeket amiket az eszközt használó beállított. Ezen változók tárolására az alarm_h és alarm_m változót használjuk.Ezt követően tudjuk a tárolt értékeket össze hasonlítani az aktuális   
+Ezt követően el kell tárolnunk azokat az értékeket amiket az eszközt használó beállított. Ezen változók tárolására az **alarm_h** és **alarm_m** változót használjuk.Ezt követően tudjuk a tárolt értékeket össze hasonlítani az aktuális idővel.
+
+> * def button_pressed(self): 
+> * print("Button Pressed")
+> * alarm_time = str(self.Set_Time.time())
+       
+> * self.alarm_h = int(alarm_time[19:21]) #value of hour is sotred in index value 19 and 20
+> * self.alarm_m = int (alarm_time[23:25]) #value of minute is sotred in index value 23 and 24
+
+> * message = "Alarm is set at " + str(self.alarm_h) + " hours " + str(self.alarm_m) + " minutes"
+> * self.label.setText(_translate("MainWindow", message, None)) 
+> * espeak.synth (message) 
