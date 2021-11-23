@@ -30,7 +30,7 @@ A programban ezt követő rész a GUI kód ahogy azt már korábban is írtam. A
 > * self.Time_LCD = QtGui.QLCDNumber(self.centralwidget)
 > * self.Time_LCD.setObjectName(_fromUtf8("Time_LCD"))
 > * self.Time_LCD.setDigitCount(8)
-> * self.Time_LCD.display(strftime("%H"+":"+"%M"+":"+"%S")) #get time from Pi and display it
+> * self.Time_LCD.display(strftime("%H"+":"+"%M"+":"+"%S")) 
 > * self.gridLayout.addWidget(self.Time_LCD, 1, 0, 1, 3)
 
 Majd a beállítást kezelő gomb jön ami élesíti az ébresztő órát.Amikor a felhasználó megnyomja a gombot akkor kell élesíteni az órát erre a button_pressed metódust használtam.
@@ -40,3 +40,5 @@ Majd a beállítást kezelő gomb jön ami élesíti az ébresztő órát.Amikor
 > * self.pushButton.clicked.connect(self.button_pressed)
 > * self.gridLayout.addWidget(self.pushButton, 2, 1, 1, 1)
 > * MainWindow.setCentralWidget(self.centralwidget) 
+
+Ezt követően el kell tárolnunk azokat az értékeket amiket az eszközt használó beállított. Ezen változók tárolására az alarm_h és alarm_m változót használjuk.Ezt követően tudjuk a tárolt értékeket össze hasonlítani az aktuális   
