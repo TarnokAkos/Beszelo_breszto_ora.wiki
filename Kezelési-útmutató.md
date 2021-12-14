@@ -9,7 +9,7 @@
 
 1. Python 2 shell használatával
 Miután bekapcsoltunk a Raspberry-t a menü programozás füle alatt a python2 shell ezt elindítjuk.
-A következő lépésben a File fül re kattintva meg nyitjuk az alarm.py nevü filet majd futtatjuk( Run -> Run module )
+A következő lépésben a File fül re kattintva meg nyitjuk az "ora.py" nevü filet majd futtatjuk( Run -> Run module )
 Ezek után ha mindent jól csináltunk be kell töltődnie a kezelő felületnek.
 2. Terminálon keresztüli indítás
 Első lépésként nyissuk meg a terminált majd gépeljük be a következőt: _"python2 ora.py"_. Ennek a rövid sornak a begépelés után 
@@ -18,5 +18,4 @@ hasonló módon el indul a felhasználói ablak.
 ## Hardverek előkészítése:
 Előkészítés ként készítsük elő az utasítás elején felsorolt eszközöket. Fontos, hogy ha nem áll rendelkezésünkre olyan kijelző ami micro HDMI csatlakozóval rendelkezik, akkor minden kép szükségez legalább egy de vélhetően két fajta át alakító a működéshez.
 
-Abban az esetben ha egy 3.5 inch-es kijelzővel szeretnénk ahhoz használhatunk GPIO-ra vagy a dedikált display csatlakozóra kapcsolható eszközt is.
-  
+Abban az esetben ha egy 3.5 inch-es kijelzővel szeretnénk ahhoz használhatunk GPIO-ra vagy a dedikált display csatlakozóra kapcsolható eszközt is. Ezen kijelzők beüzemelése annyiban komplikáltabb csak, hogy a hozzájuk tartozó illesztő programot kell a terminálon keresztül telepítenünk, ezek leírása mellékelve van az adott periféiához.
