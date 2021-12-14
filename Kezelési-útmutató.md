@@ -16,4 +16,6 @@ Első lépésként nyissuk meg a terminált majd gépeljük be a következőt: _
 hasonló módon el indul a felhasználói ablak.
 
 ## Hardverek előkészítése:
-Előkészítés ként készítsük elő az utasítás elején felsorolt eszközöket. Fontos, hogy ha nem áll rendelkezésünkre olyan kijelző ami micro HDMI csatlakozóval rendelkezik
+Előkészítés ként készítsük elő az utasítás elején felsorolt eszközöket. Fontos, hogy ha nem áll rendelkezésünkre olyan kijelző ami micro HDMI csatlakozóval rendelkezik, akkor minden kép szükségez legalább egy de vélhetően két fajta át alakító a működéshez.
+
+Abban az esetben ha egy 3.5 inch-es kijelzővel szeretnénk 
