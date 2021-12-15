@@ -55,3 +55,5 @@ Ezt követően el kell tárolnunk azokat az értékeket amiket az eszközt haszn
 > * message = "Alarm is set at " + str(self.alarm_h) + " hours " + str(self.alarm_m) + " minutes"
 > * self.label.setText(_translate("MainWindow", message, None)) 
 > * espeak.synth (message) 
+
+Nem utolsó sorban kell egy módszer arra, hogy a felhasználó által be állított értékeket össze hasonlítsuk az aktuális idővel, majd ez után értesíteni tudjuk a felhasználót a sikeres élesítésről.   
