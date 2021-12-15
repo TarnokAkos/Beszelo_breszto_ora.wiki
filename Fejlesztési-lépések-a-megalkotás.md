@@ -56,4 +56,4 @@ Ezt követően el kell tárolnunk azokat az értékeket amiket az eszközt haszn
 > * self.label.setText(_translate("MainWindow", message, None)) 
 > * espeak.synth (message) 
 
-Nem utolsó sorban kell egy módszer arra, hogy a felhasználó által be állított értékeket össze hasonlítsuk az aktuális idővel, majd ez után értesíteni tudjuk a felhasználót a sikeres élesítésről. Erre a programban a time funkciót használjuk. A funkció össze hasonlítja a current_h-t az alarm_h-val majd ugyan ezt megtesz a perceket tartalmazó váltózókkal is.
+Nem utolsó sorban kell egy módszer arra, hogy a felhasználó által be állított értékeket össze hasonlítsuk az aktuális idővel, majd ez után értesíteni tudjuk a felhasználót a sikeres élesítésről. Erre a programban a time funkciót használjuk. A funkció össze hasonlítja a current_h-t az alarm_h-val majd ugyan ezt megtesz a perceket tartalmazó váltózókkal is. Ha ezek egyezzenek akkor bekapcsol az óra és a GUI felirat mellett egy hang üzenettel is jelez a felhasználónak. Most amikor az óra  működésbe lép az aktuális idő bemondása mellett jó reggeltet köszön, de ezt át írhatjuk bármien tetszóleges szövegre a message1 váltózó módosításával.
