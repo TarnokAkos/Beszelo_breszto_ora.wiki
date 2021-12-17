@@ -4,6 +4,7 @@
 * 1 db monitor vagy 1 db a másik csatlakozókat használó kijelző amit csatlakoztatni tudunk a Raspberry-re
 * Egy billentyűzet és egér párosa a program indításához és az ébresztő be állításához
 * Aktív internet kapcsolat ami az idő szinkronizációhoz kell 
+* 1 db micro HDMI-t sima HDMI-re átalakító
 
 ## Beüzemelés: 
 
