@@ -1,4 +1,4 @@
-##  A használathoz szükséges eszközök
+##  A használathoz szükséges eszközök:
 * 1 db Raspberry Pi 3-as vagy 4-es
 * 1 db hangszóró és egy hozzá tartozó aux kábel
 * 1 db monitor vagy 1 db a másik csatlakozókat használó kijelző amit csatlakoztatni tudunk a Raspberry-re
