@@ -72,3 +72,6 @@ Nem utolsó sorban kell egy módszer arra, hogy a felhasználó által be állí
 >* self.label.setText(_translate("MainWindow",message1, None)) #display the message on GUI screen 
 >* espeak.synth (message) #speak the message through audio jack
 >* time.sleep(1)
+
+## Fontos!
+A hardveres és beüzemelés útmutatót rész a használati utasítás című rész tartalmazza. A teljes és működő program kód pedig megtalálható a kód szekció alatt. 
