@@ -19,4 +19,4 @@ hasonló módon el indul a felhasználói ablak.
 ## Hardverek előkészítése:
 Előkészítés ként készítsük elő az utasítás elején felsorolt eszközöket. Fontos, hogy ha nem áll rendelkezésünkre olyan kijelző ami micro HDMI csatlakozóval rendelkezik, akkor minden kép szükségez legalább egy de vélhetően két fajta át alakító a működéshez.
 
-Abban az esetben ha egy 3.5 inch-es kijelzővel szeretnénk ahhoz használhatunk GPIO-ra vagy a dedikált display csatlakozóra kapcsolható eszközt is. Ezen kijelzők beüzemelése annyiban komplikáltabb csak, hogy a hozzájuk tartozó illesztő programot kell a terminálon keresztül telepítenünk, ezek leírása mellékelve van az adott periféiához.
+Abban az esetben ha egy 3.5 inch-es kijelzővel szeretnénk ahhoz használhatunk GPIO-ra vagy a dedikált display csatlakozóra kapcsolható eszközt is. Ezen kijelzők beüzemelése annyiban komplikáltabb csak, hogy a hozzájuk tartozó illesztő programot kell a terminálon keresztül telepítenünk, ezek leírása mellékelve van az adott periféiához. Ezek a piacon kapható különböző mérető kijelzők abban tudnak nagy segítségünkre lenni, hogy ezek által mobilizálni tudjuk a Raspberrynket.  
