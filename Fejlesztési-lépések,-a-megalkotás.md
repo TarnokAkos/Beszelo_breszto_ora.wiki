@@ -57,3 +57,18 @@ Ezt követően el kell tárolnunk azokat az értékeket amiket az eszközt haszn
 > * espeak.synth (message) 
 
 Nem utolsó sorban kell egy módszer arra, hogy a felhasználó által be állított értékeket össze hasonlítsuk az aktuális idővel, majd ez után értesíteni tudjuk a felhasználót a sikeres élesítésről. Erre a programban a time funkciót használjuk. A funkció össze hasonlítja a current_h-t az alarm_h-val majd ugyan ezt megtesz a perceket tartalmazó váltózókkal is. Ha ezek egyezzenek akkor bekapcsol az óra és a GUI felirat mellett egy hang üzenettel is jelez a felhasználónak. Most amikor az óra  működésbe lép az aktuális idő bemondása mellett jó reggeltet köszön, de ezt át írhatjuk bármien tetszóleges szövegre a message1 váltózó módosításával.
+
+>* def Time(self): #Function to compare current time with set time
+>* self.Time_LCD.display(strftime("%H"+":"+"%M"+":"+"%S"))
+>* self.current_h = int (strftime("%H"))
+>* self.current_m = int (strftime("%M"))
+
+>* if (self.current_h == self.alarm_h) and (self.current_m == self.alarm_m) and ((int(strftime("%S"))%15) == 0): #if the both time match
+>* print("ALARM ON!!!!!")
+           
+>* message1 = " The time is " + str(self.alarm_h) + " : " + str(self.alarm_m) + " on " + strftime("%A")
+>* message = "Sir, Good morning.. This is your wake up Alarm." + message1
+
+>* self.label.setText(_translate("MainWindow",message1, None)) #display the message on GUI screen 
+>* espeak.synth (message) #speak the message through audio jack
+>* time.sleep(1)
